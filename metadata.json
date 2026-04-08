@@ -1,0 +1,5 @@
+{
+  "name": "Contador de Tiempos",
+  "description": "Herramienta de control de tiempos para oficina técnica. Registro rápido de códigos de proyecto, historial de actividades y análisis visual de dedicación.",
+  "requestFramePermissions": []
+}
